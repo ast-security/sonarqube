@@ -23,7 +23,7 @@
     "intl-relativeformat": "2.1.0",
     "jquery": "2.2.0",
     "keymaster": "1.6.2",
-    "lodash": "4.17.4",
+    "lodash": "4.17.23",
     "prop-types": "15.6.0",
     "rc-tooltip": "3.5.0",
     "react": "16.2.0",
